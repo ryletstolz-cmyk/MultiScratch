@@ -1,0 +1,21 @@
+{
+  "name": "multiscratch",
+  "version": "1.0.0",
+  "license": "AGPL-3.0-or-later",
+  "description": "Live multiplayer collaborative Scratch editor powered by Xcratch with roles, invites, solo testing, and owner-forced group testing.",
+  "type": "module",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "build:wp": "node scripts/build-wp-plugin.mjs",
+    "test": "node test/verify.mjs && node test/verify-wp.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "jszip": "^3.10.1",
+    "ws": "^8.18.0"
+  }
+}

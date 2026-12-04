@@ -1,0 +1,1441 @@
+<div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <!-- PORTAL / COMMUNITY SHELL -->
+  <div id="portal-view" class="portal-view">
+    <header class="portal-header">
+      <div class="portal-header-inner">
+        <div class="portal-header-left">
+          <button id="btn-brand-home" class="brand-btn" type="button" title="MultiScratch Home">
+            <span class="brand-logo-mark" aria-hidden="true">
+              <svg viewBox="0 0 36 36" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M8 14L6 6L14 10.5C15.3 10.1 16.6 10 18 10C19.4 10 20.7 10.1 22 10.5L30 6L28 14C29.5 16 30.2 18.4 30 21C29.6 26.6 24.4 30 18 30C11.6 30 6.4 26.6 6 21C5.8 18.4 6.5 16 8 14Z" fill="#ffffff" stroke="#575e75" stroke-width="1.8" stroke-linejoin="round"/>
+                <ellipse cx="14" cy="18.5" rx="1.6" ry="2.2" fill="#2d3345"/>
+                <ellipse cx="22" cy="18.5" rx="1.6" ry="2.2" fill="#2d3345"/>
+                <polygon points="18,22.2 16,20.2 20,20.2" fill="#ff8c1a"/>
+                <path d="M14.5 23.5C16.5 25.2 19.5 25.2 21.5 23.5" stroke="#575e75" stroke-width="1.6" stroke-linecap="round"/>
+              </svg>
+            </span>
+            <span class="brand-wordmark brand-wordmark-svg" aria-label="MultiScratch">
+              <svg viewBox="0 0 132 28" width="124" height="26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <text x="1" y="21" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="900" letter-spacing="-0.4" fill="#ffffff" stroke="#575e75" stroke-width="3.2" paint-order="stroke" stroke-linejoin="round">Multi<tspan fill="#ffab19">Scratch</tspan></text>
+              </svg>
+            </span>
+          </button>
+
+          <nav class="portal-nav" aria-label="Main Navigation">
+            <button id="nav-create" class="nav-pill active" type="button" data-section="create">Create</button>
+            <button id="nav-space" class="nav-pill" type="button" data-section="space">Explore</button>
+            <button id="nav-jams" class="nav-pill" type="button" data-section="jams">Game Jams</button>
+            <button id="nav-teams" class="nav-pill" type="button" data-section="teams">Teams</button>
+          </nav>
+
+          <form id="header-quick-search-form" class="header-search-form" role="search">
+            <span class="header-search-icon" aria-hidden="true">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+            </span>
+            <input id="header-quick-search-input" type="search" placeholder="Search" aria-label="Search Scratch and Explore projects" />
+          </form>
+        </div>
+
+        <div class="portal-header-right">
+          <button id="btn-header-team" class="header-chip team-chip" type="button" title="Active Team (auto-invited when you create projects)">
+            <span id="header-team-icon-slot"></span>
+            <span id="header-team-name">No Team</span>
+          </button>
+
+          <div class="notif-wrap">
+            <button id="btn-notifications" class="icon-chip-btn" type="button" title="Notifications" aria-label="Notifications">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/>
+                <path d="M13.73 21a2 2 0 0 1-3.46 0"/>
+              </svg>
+              <span id="notif-unread-badge" class="badge-dot hidden">0</span>
+            </button>
+          </div>
+
+          <button id="btn-theme-toggle" class="icon-chip-btn" type="button" title="Switch Dark / Light Theme" aria-label="Toggle Theme">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          </button>
+
+          <button id="btn-my-profile" class="header-chip profile-chip" type="button" title="Your Personal Profile Picture &amp; Name">
+            <span id="header-profile-avatar-slot"></span>
+            <span id="header-profile-name">Set Profile</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div class="portal-main">
+      <!-- SECTION 1: CREATE & JOIN (FIRST ON OPEN) -->
+      <section id="section-create" class="portal-section">
+        <!-- Full-width Scratch Front-Page Hero -->
+        <div class="scratch-spotlight-card">
+          <div class="scratch-spotlight-main">
+            <div class="scratch-spotlight-copy">
+              <h2>Create stories, games, and animations &mdash; share with others</h2>
+              <p>
+                Build live collaborative Scratch 3.0 projects with teammates, test &amp; remix any Scratch project, or join community Game Jams.
+              </p>
+              <div class="scratch-spotlight-actions">
+                <button id="btn-open-scratch-browser" class="btn btn-scratch-white btn-lg" type="button">Browse Templates</button>
+                <button id="btn-jump-space" class="btn btn-scratch-purple btn-lg" type="button">Explore Projects</button>
+              </div>
+            </div>
+            <div class="scratch-hero-art" aria-hidden="true">
+              <svg viewBox="0 0 220 156" width="232" height="164" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <!-- Scratch Hat Block: when green flag clicked -->
+                <path d="M12 24 C28 10, 56 10, 74 24 L170 24 A6 6 0 0 1 176 30 L176 50 A6 6 0 0 1 170 56 L50 56 L45 61 L30 61 L25 56 L18 56 A6 6 0 0 1 12 50 Z" fill="#ffbf00" stroke="#cc9900" stroke-width="2"/>
+                <text x="22" y="44" font-family="'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="800" fill="#ffffff">when</text>
+                <path d="M55 32 L64 36 L55 40 Z" fill="#4cbf56" stroke="#2d7a34" stroke-width="1"/>
+                <line x1="55" y1="32" x2="55" y2="46" stroke="#2d7a34" stroke-width="2" stroke-linecap="round"/>
+                <text x="69" y="44" font-family="'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="800" fill="#ffffff">clicked</text>
+                <!-- Scratch Motion Block: move 10 steps -->
+                <path d="M12 58 L24 58 L29 63 L46 63 L51 58 L154 58 A6 6 0 0 1 160 64 L160 88 A6 6 0 0 1 154 94 L51 94 L46 99 L29 99 L24 94 L18 94 A6 6 0 0 1 12 88 Z" fill="#4c97ff" stroke="#3373cc" stroke-width="2"/>
+                <text x="22" y="80" font-family="'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="800" fill="#ffffff">move</text>
+                <rect x="58" y="67" width="26" height="18" rx="9" fill="#ffffff" stroke="#3373cc" stroke-width="1.5"/>
+                <text x="71" y="80" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="800" fill="#575e75">10</text>
+                <text x="90" y="80" font-family="'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="800" fill="#ffffff">steps</text>
+                <!-- Scratch Looks Block: say Hello! -->
+                <path d="M12 96 L24 96 L29 101 L46 101 L51 96 L154 96 A6 6 0 0 1 160 102 L160 126 A6 6 0 0 1 154 132 L18 132 A6 6 0 0 1 12 126 Z" fill="#9966ff" stroke="#774dcb" stroke-width="2"/>
+                <text x="22" y="118" font-family="'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="800" fill="#ffffff">say</text>
+                <rect x="48" y="105" width="54" height="18" rx="9" fill="#ffffff" stroke="#774dcb" stroke-width="1.5"/>
+                <text x="75" y="118" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="800" fill="#575e75">Hello!</text>
+                <!-- Friendly Scratch Cat badge -->
+                <circle cx="182" cy="112" r="28" fill="#ffab19" stroke="#ffffff" stroke-width="3"/>
+                <path d="M167 98 L164 84 L176 93 C180 91.5 184 91.5 188 93 L200 84 L197 98 C200 102 201 107 200 112 C199 121 191 127 182 127 C173 127 165 121 164 112 C163 107 164 102 167 98 Z" fill="#ffffff" stroke="#575e75" stroke-width="2" stroke-linejoin="round"/>
+                <ellipse cx="176" cy="109" rx="2.1" ry="3" fill="#2d3345"/>
+                <ellipse cx="188" cy="109" rx="2.1" ry="3" fill="#2d3345"/>
+                <polygon points="182,115 179,112 185,112" fill="#ff8c1a"/>
+                <path d="M176 118 C179 121 185 121 188 118" stroke="#575e75" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+            </div>
+          </div>
+          <div class="scratch-quick-lookup">
+            <label class="field">
+              <span>Load any Scratch Template ID or URL</span>
+              <div class="inline-input-row">
+                <input id="quick-scratch-id-input" type="text" placeholder="e.g. 14352503 or scratch.mit.edu/projects/..." />
+                <button id="btn-quick-scratch-load" class="btn btn-scratch-purple" type="button">Load &amp; Test</button>
+              </div>
+            </label>
+          </div>
+        </div>
+
+        <div class="lobby-shell">
+          <section class="lobby-card">
+            <!-- Invite Mode Card -->
+            <div id="invite-join-panel" class="hidden">
+              <div class="invite-badge">Project Invitation</div>
+              <h2 id="invite-project-title">Join Project</h2>
+              <p id="invite-project-meta" class="muted-text"></p>
+              <form id="invite-join-form" class="stack-form">
+                <label class="field">
+                  <span>Your Display Name</span>
+                  <input id="invite-display-name" type="text" maxlength="32" placeholder="e.g. Alex" required />
+                </label>
+                <div id="invite-safety-box" class="ms-safety-box hidden" role="alert"></div>
+                <div id="invite-error" class="form-error hidden"></div>
+                <button type="submit" class="btn btn-primary btn-lg">Join Project Now</button>
+                <button id="invite-switch-password-btn" type="button" class="btn btn-ghost">
+                  Use Project Name &amp; Password instead
+                </button>
+              </form>
+            </div>
+
+            <!-- Standard Create / Join Tabs (Create Project first!) -->
+            <div id="auth-tabs-panel">
+              <div class="tab-bar" role="tablist">
+                <button id="tab-create" class="tab-btn active" type="button" role="tab" aria-selected="true">
+                  Create Project
+                </button>
+                <button id="tab-join" class="tab-btn" type="button" role="tab" aria-selected="false">
+                  Join Project
+                </button>
+              </div>
+
+              <!-- CREATE FORM -->
+              <form id="create-form" class="stack-form">
+                <div id="create-team-banner" class="team-auto-banner hidden">
+                  <div class="team-auto-left">
+                    <span id="create-team-icon-slot"></span>
+                    <div>
+                      <strong id="create-team-banner-name">Team</strong>
+                      <div class="small-muted">Auto-invites &amp; notifies all teammates</div>
+                    </div>
+                  </div>
+                  <label class="switch-inline">
+                    <input id="create-auto-invite-team" type="checkbox" checked />
+                    <span>Auto-invite</span>
+                  </label>
+                </div>
+                <div id="create-no-team-hint" class="info-hint-bar">
+                  <span>Want teammates auto-invited on creation?</span>
+                  <button id="btn-create-go-teams" class="link-btn" type="button">Create or Join a Team &rarr;</button>
+                </div>
+
+                <label class="field">
+                  <span>Project Name</span>
+                  <input id="create-project-name" type="text" maxlength="64" placeholder="e.g. Space Platformer" required />
+                </label>
+                <label class="field">
+                  <span>Project Password (min 6 characters)</span>
+                  <input id="create-password" type="password" minlength="6" maxlength="128" placeholder="At least 6 characters" required />
+                </label>
+                <div class="two-col">
+                  <label class="field">
+                    <span>Your Name (Owner)</span>
+                    <input id="create-owner-name" type="text" maxlength="32" placeholder="Your name" required />
+                  </label>
+                  <label class="field">
+                    <span>Default Join Role</span>
+                    <select id="create-default-role">
+                      <option value="editor" selected>Editor (can code &amp; edit)</option>
+                      <option value="tester">Tester (play &amp; test only)</option>
+                      <option value="viewer">Viewer (watch live)</option>
+                    </select>
+                  </label>
+                </div>
+                <label class="field">
+                  <span>Starter Template</span>
+                  <select id="create-template-select">
+                    <option value="">Blank Starter (Default)</option>
+                  </select>
+                </label>
+                <div class="two-col">
+                  <label class="field">
+                    <span>Owner PIN (Optional, 6+ chars)</span>
+                    <input id="create-owner-pin" type="password" minlength="6" maxlength="64" autocomplete="off" placeholder="Auto-generated if blank" />
+                  </label>
+                  <label class="field">
+                    <span>Import .sb3 (Optional)</span>
+                    <input id="create-sb3-file" type="file" accept=".sb3,.zip" />
+                  </label>
+                </div>
+
+                <label class="checkbox-field">
+                  <input id="create-non-scratch" type="checkbox" />
+                  <span>Enable non-Scratch features (Xcratch, PenguinMod &amp; TurboWarp extensions)</span>
+                </label>
+                <label class="checkbox-field">
+                  <input id="create-allow-chat" type="checkbox" />
+                  <span>Enable live text chat (Owner-only, OFF by default &mdash; Scratch Safety Filter enforced)</span>
+                </label>
+
+                <div id="create-safety-box" class="ms-safety-box hidden" role="alert"></div>
+                <div id="create-error" class="form-error hidden"></div>
+                <button id="create-submit-btn" type="submit" class="btn btn-primary btn-lg">Create Project</button>
+              </form>
+
+              <!-- JOIN FORM -->
+              <form id="join-form" class="stack-form hidden">
+                <label class="field">
+                  <span>Project Name</span>
+                  <input id="join-project-name" type="text" maxlength="64" placeholder="Enter exact project name" required />
+                </label>
+                <label class="field">
+                  <span>Project Password</span>
+                  <input id="join-password" type="password" maxlength="128" placeholder="Enter project password" />
+                </label>
+                <label class="field">
+                  <span>Your Display Name</span>
+                  <input id="join-display-name" type="text" maxlength="32" placeholder="How others will see you" required />
+                </label>
+
+                <details class="owner-pin-details">
+                  <summary>Reclaim Owner Role (Optional Owner PIN)</summary>
+                  <label class="field" style="margin-top: 10px;">
+                    <span>Owner PIN</span>
+                    <input id="join-owner-pin" type="password" maxlength="64" autocomplete="off" placeholder="Enter owner PIN to log in as Owner" />
+                  </label>
+                </details>
+
+                <div id="join-safety-box" class="ms-safety-box hidden" role="alert"></div>
+                <div id="join-error" class="form-error hidden"></div>
+                <button id="join-submit-btn" type="submit" class="btn btn-primary btn-lg">Join Project</button>
+              </form>
+            </div>
+          </section>
+
+          <div class="lobby-hero">
+            <aside id="maker-promo-card" class="maker-promo-card" aria-label="Maker 3D Engine Advertisement">
+              <div class="maker-promo-top">
+                <span class="maker-promo-badge">AD &bull; 3D ENGINE</span>
+                <span class="maker-promo-tag">Instant Load</span>
+              </div>
+              <div class="maker-promo-row">
+                <div class="maker-promo-art" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#22d3ee" stroke-width="2.1" stroke-linejoin="round"><polygon points="12 2 21 7 21 17 12 22 3 17 3 7 12 2"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+                </div>
+                <div class="maker-promo-copy">
+                  <h3>Maker 3D Studio</h3>
+                  <p>Build multiplayer 3D games with visual blocks &mdash; no install needed.</p>
+                </div>
+                <button id="btn-open-maker" class="btn btn-sm btn-maker-promo" type="button">Try Maker 3D &rarr;</button>
+              </div>
+            </aside>
+
+            <div class="scratch-info-box">
+              <div class="box-header">What you can do on MultiScratch</div>
+              <div class="feature-grid">
+                <div class="feature-card">
+                  <div class="feature-icon-box fb-motion" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                  </div>
+                  <div>
+                    <h3>Scratch Safety &amp; Lockdown</h3>
+                    <p>Protected passwords &amp; PINs, optional owner-only chat, and a live Scratch Safety Word Box.</p>
+                  </div>
+                </div>
+                <div class="feature-card">
+                  <div class="feature-icon-box fb-looks" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                  </div>
+                  <div>
+                    <h3>Teams &amp; Auto-Invites</h3>
+                    <p>Teams replace accounts. Creating a project auto-invites your teammates &amp; notifies everyone.</p>
+                  </div>
+                </div>
+                <div class="feature-card">
+                  <div class="feature-icon-box fb-events" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+                  </div>
+                  <div>
+                    <h3>Game Jams &amp; Voting</h3>
+                    <p>Host themed Game Jams, submit shared projects, and vote on the community leaderboard.</p>
+                  </div>
+                </div>
+                <div class="feature-card">
+                  <div class="feature-icon-box fb-ops" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                  </div>
+                  <div>
+                    <h3>Solo &amp; Group Testing</h3>
+                    <p>Test privately while coding, or let the owner start a synchronized Group Test for everyone.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div id="recent-projects-box" class="recent-box hidden">
+              <div class="box-header">Recent Collaborative Projects</div>
+              <div id="recent-projects-list" class="recent-list"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 2: PROJECT SPACE -->
+      <section id="section-space" class="portal-section hidden">
+        <div class="section-banner space-banner">
+          <div>
+            <h2>Explore MultiScratch Projects</h2>
+            <p class="muted-text">Discover community projects built &amp; shared by MultiScratch Teams. Want Scratch templates instead? Browse the Templates library!</p>
+          </div>
+          <div id="space-stats-row" class="stats-pills-row">
+            <div class="stat-pill"><strong id="stat-published-count">0</strong><span>Shared</span></div>
+            <div class="stat-pill"><strong id="stat-total-plays">0</strong><span>Plays</span></div>
+            <div class="stat-pill"><strong id="stat-total-likes">0</strong><span>Likes</span></div>
+            <div class="stat-pill"><strong id="stat-active-jams">0</strong><span>Active Jams</span></div>
+            <button id="btn-space-open-templates" class="btn btn-secondary btn-sm" type="button">Browse Templates</button>
+          </div>
+        </div>
+
+        <div class="filter-toolbar" style="margin-bottom:10px;">
+          <div id="space-source-bar" class="chip-bar hidden" role="group" aria-label="Project source filter">
+            <button class="chip-btn active" type="button" data-source="multiscratch">MultiScratch</button>
+          </div>
+          <div class="search-box-wrap">
+            <span class="search-icon" aria-hidden="true">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+            </span>
+            <input id="space-search-input" type="search" placeholder="Search MultiScratch projects by title, creator, team, or #tag..." />
+          </div>
+          <select id="space-sort-select" class="compact-select" aria-label="Sort published projects">
+            <option value="popular" selected>Most Popular</option>
+            <option value="trending">Trending</option>
+            <option value="newest">Newest</option>
+            <option value="plays">Most Played</option>
+            <option value="likes">Most Liked</option>
+            <option value="stars">Most Starred</option>
+            <option value="remixes">Most Remixed</option>
+          </select>
+        </div>
+
+        <div class="filter-toolbar">
+          <div id="space-category-bar" class="chip-bar">
+            <button class="chip-btn active" type="button" data-cat="All">All</button>
+            <button class="chip-btn" type="button" data-cat="Games">Games</button>
+            <button class="chip-btn" type="button" data-cat="Animations">Animations</button>
+            <button class="chip-btn" type="button" data-cat="Art">Art</button>
+            <button class="chip-btn" type="button" data-cat="Music">Music</button>
+            <button class="chip-btn" type="button" data-cat="Stories">Stories</button>
+            <button class="chip-btn" type="button" data-cat="Experiments">Experiments</button>
+          </div>
+        </div>
+
+        <div id="space-projects-grid" class="cards-grid"></div>
+        <div class="load-more-row">
+          <button id="btn-space-load-more" class="btn btn-secondary hidden" type="button">Load More Projects</button>
+        </div>
+        <div id="space-empty-state" class="empty-state hidden">
+          <h3>No Shared Projects Match Yet</h3>
+          <p class="muted-text">Create or remix a project and have the Project Owner click <strong>Share</strong> inside the editor to showcase it in Explore!</p>
+          <button id="btn-empty-go-create" class="btn btn-primary" type="button">Create a Project</button>
+        </div>
+      </section>
+
+      <!-- SECTION 3: GAME JAMS -->
+      <section id="section-jams" class="portal-section hidden">
+        <div class="section-banner jams-banner">
+          <div>
+            <h2>Game Jams</h2>
+            <p class="muted-text">Host themed coding challenges, submit your shared creations, play entries, and vote on the leaderboard.</p>
+          </div>
+          <button id="btn-open-host-jam" class="btn btn-accent btn-lg" type="button">
+            + Host a Game Jam
+          </button>
+        </div>
+
+        <div class="filter-toolbar">
+          <div class="search-box-wrap">
+            <span class="search-icon" aria-hidden="true">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+            </span>
+            <input id="jams-search-input" type="search" placeholder="Search Game Jams by title, theme, or host..." />
+          </div>
+          <div id="jams-status-bar" class="chip-bar">
+            <button class="chip-btn active" type="button" data-status="all">All Jams</button>
+            <button class="chip-btn" type="button" data-status="active">Active</button>
+            <button class="chip-btn" type="button" data-status="upcoming">Upcoming</button>
+            <button class="chip-btn" type="button" data-status="ended">Ended</button>
+          </div>
+        </div>
+
+        <div id="jams-grid" class="jams-grid"></div>
+        <div id="jams-empty-state" class="empty-state hidden">
+          <h3>No Game Jams Yet</h3>
+          <p class="muted-text">Be the first to host a Game Jam for your friends or Team!</p>
+          <button id="btn-empty-host-jam" class="btn btn-accent" type="button">Host First Game Jam</button>
+        </div>
+      </section>
+
+      <!-- SECTION 4: TEAMS (REPLACES ACCOUNTS) -->
+      <section id="section-teams" class="portal-section hidden">
+        <div class="section-banner teams-banner">
+          <div>
+            <h2>Teams</h2>
+            <p class="muted-text">
+              Join or create a Team instead of an account. Your Team is automatically invited whenever you create a project!
+              The <strong>Team Owner</strong> sets the Team Icon, Name &amp; Description, while each member picks their own <strong>personal Profile Picture</strong>.
+            </p>
+          </div>
+          <div class="banner-actions">
+            <button id="btn-open-create-team" class="btn btn-primary btn-lg" type="button">+ Create Team</button>
+            <button id="btn-open-join-team" class="btn btn-secondary btn-lg" type="button">Join Team</button>
+          </div>
+        </div>
+
+        <!-- Joined / Active Team Workspace -->
+        <div id="my-teams-panel" class="teams-workspace hidden">
+          <div class="teams-switcher-row">
+            <div class="section-sub-title">Your Joined Teams</div>
+            <div id="my-teams-pills" class="chip-bar"></div>
+          </div>
+
+          <div id="active-team-card" class="active-team-card hidden">
+            <div class="active-team-head">
+              <div class="active-team-identity">
+                <div id="active-team-icon-slot"></div>
+                <div>
+                  <div class="team-title-row">
+                    <h3 id="active-team-name">Team Name</h3>
+                    <span id="active-team-role-badge" class="role-badge role-owner">Owner</span>
+                  </div>
+                  <p id="active-team-desc" class="muted-text"></p>
+                  <div class="team-meta-line">
+                    <span>Owner: <strong id="active-team-owner"></strong></span>
+                    <span>&middot;</span>
+                    <span>Invite Code: <code id="active-team-invite-code"></code></span>
+                    <button id="btn-copy-team-invite" class="btn btn-xs btn-ghost" type="button">Copy Team Invite Link</button>
+                  </div>
+                  <div id="active-team-reactions" class="reaction-bar" style="margin-top:8px;">
+                    <button id="btn-active-team-follow" class="react-btn" type="button"><svg class="ms-ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg> Follow <span id="active-team-follow-count">0</span></button>
+                    <button id="btn-active-team-like" class="react-btn" type="button"><svg class="ms-ui-ico" viewBox="0 0 24 24" fill="currentColor"><path d="M2 21h4V9H2v12zm20-11c0-1.1-.9-2-2-2h-6.31l.95-4.57.03-.32c0-.41-.17-.79-.44-1.06L13.17 1 6.59 7.59C6.22 7.95 6 8.45 6 9v10c0 1.1.9 2 2 2h9c.83 0 1.54-.5 1.84-1.22l3.02-7.05c.09-.23.14-.47.14-.73v-2z"/></svg> <span id="active-team-like-count">0</span></button>
+                    <button id="btn-active-team-dislike" class="react-btn" type="button"><svg class="ms-ui-ico" viewBox="0 0 24 24" fill="currentColor"><path d="M22 3h-4v12h4V3zM2 14c0 1.1.9 2 2 2h6.31l-.95 4.57-.03.32c0 .41.17.79.44 1.06L10.83 23l6.59-6.59c.36-.36.58-.86.58-1.41V5c0-1.1-.9-2-2-2H7c-.83 0-1.54.5-1.84 1.22l-3.02 7.05c-.09.23-.14.47-.14.73v2z"/></svg> <span id="active-team-dislike-count">0</span></button>
+                    <button id="btn-active-team-star" class="react-btn" type="button"><svg class="ms-ui-ico" viewBox="0 0 24 24" fill="currentColor"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg> <span id="active-team-star-count">0</span></button>
+                  </div>
+                </div>
+              </div>
+              <div class="active-team-actions">
+                <button id="btn-edit-my-look" class="btn btn-sm btn-secondary" type="button"><svg class="ms-ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M5 20a7 7 0 0 1 14 0"/></svg> Change My Profile Picture</button>
+                <button id="btn-edit-team" class="btn btn-sm btn-primary hidden" type="button"><svg class="ms-ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 20h9M16.5 3.5a2.12 2.12 0 1 1 3 3L7 19l-4 1 1-4Z"/></svg> Edit Team Icon &amp; Info</button>
+                <button id="btn-leave-team-local" class="btn btn-sm btn-ghost danger-text" type="button">Switch Out</button>
+              </div>
+            </div>
+
+            <div class="team-columns">
+              <div>
+                <h4 class="col-title">Team Members <span class="small-muted">(Personal Profile Pictures)</span></h4>
+                <div id="active-team-members" class="team-members-list"></div>
+              </div>
+              <div>
+                <h4 class="col-title">Team Projects <span class="small-muted">(Auto-invited to Team)</span></h4>
+                <div id="active-team-projects" class="team-projects-list"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="filter-toolbar" style="margin-top: 20px;">
+          <div class="search-box-wrap">
+            <span class="search-icon" aria-hidden="true">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+            </span>
+            <input id="teams-search-input" type="search" placeholder="Search all Teams by name, description, or owner..." />
+          </div>
+        </div>
+      <div id="all-teams-grid" class="cards-grid"></div>
+      </section>
+
+      <footer class="scratch-footer">
+        <div class="scratch-footer-inner">
+          <span class="scratch-footer-brand">MultiScratch</span>
+          <span>Collaborative Scratch 3.0 &amp; Xcratch Community</span>
+          <span>&middot;</span>
+          <span>Scratch Safety Word Box Active</span>
+          <span>&middot;</span>
+          <span>Private Passwords &amp; Owner-Controlled Chat</span>
+          <span>&middot;</span>
+          <a id="footer-source-link" href="https://github.com/xcratch/xcratch.github.io" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;">Source Code (AGPL-3.0)</a>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <!-- NOTIFICATIONS POPOVER -->
+  <div id="notifications-popover" class="notifications-popover hidden" role="dialog" aria-label="Notifications">
+    <div class="notif-pop-head">
+      <strong><svg class="ms-ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg> Notifications</strong>
+      <button id="btn-mark-all-read" class="btn btn-xs btn-ghost" type="button">Mark All Read</button>
+    </div>
+    <div id="notifications-list" class="notif-list"></div>
+  </div>
+
+  <!-- WORKSPACE VIEW (COLLABORATIVE EDITOR) -->
+  <div id="workspace-view" class="workspace-view hidden">
+    <header class="topbar">
+      <div class="topbar-left">
+        <div class="topbar-brand">
+          <span class="brand-logo-mark brand-logo-sm" aria-hidden="true">
+            <svg viewBox="0 0 36 36" width="17" height="17" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M8 14L6 6L14 10.5C15.3 10.1 16.6 10 18 10C19.4 10 20.7 10.1 22 10.5L30 6L28 14C29.5 16 30.2 18.4 30 21C29.6 26.6 24.4 30 18 30C11.6 30 6.4 26.6 6 21C5.8 18.4 6.5 16 8 14Z" fill="#ffffff" stroke="#575e75" stroke-width="1.8" stroke-linejoin="round"/>
+              <ellipse cx="14" cy="18.5" rx="1.6" ry="2.2" fill="#2d3345"/>
+              <ellipse cx="22" cy="18.5" rx="1.6" ry="2.2" fill="#2d3345"/>
+              <polygon points="18,22.2 16,20.2 20,20.2" fill="#ff8c1a"/>
+            </svg>
+          </span>
+          <svg viewBox="0 0 112 24" width="102" height="22" xmlns="http://www.w3.org/2000/svg" aria-label="MultiScratch">
+            <text x="1" y="18" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="900" letter-spacing="-0.3" fill="#ffffff" stroke="#575e75" stroke-width="2.6" paint-order="stroke" stroke-linejoin="round">Multi<tspan fill="#ffab19">Scratch</tspan></text>
+          </svg>
+        </div>
+        <div class="divider-v"></div>
+        <div class="project-pill">
+          <span id="ws-team-badge" class="ws-team-badge hidden"></span>
+          <span id="ws-project-name" class="project-title">Project</span>
+          <span id="ws-sync-badge" class="sync-badge connecting">Connecting</span>
+          <span id="ws-role-badge" class="role-badge role-editor">Editor</span>
+        </div>
+      </div>
+
+      <div id="presence-strip" class="presence-strip" title="Online collaborators"></div>
+
+      <div class="topbar-actions">
+        <button id="btn-publish-project" class="btn btn-sm btn-share owner-only hidden" type="button" title="Share this project on Explore (Owner only)">
+          Share
+        </button>
+
+        <button id="btn-solo-test" class="btn btn-sm btn-secondary" type="button" title="Test the project yourself without interrupting others">
+          Test
+        </button>
+        <button id="btn-turbowarp-run" class="btn btn-sm btn-turbowarp" type="button" title="Run this project in TurboWarp (60 FPS, Turbo Mode &amp; Compiled Player)">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+          <span id="btn-turbowarp-label">TurboWarp</span>
+        </button>
+        <button id="btn-group-test" class="btn btn-sm btn-accent hidden" type="button" title="Force everyone in the project into synchronized Group Test">
+          Group Test
+        </button>
+        <button id="btn-members" class="btn btn-sm btn-ghost" type="button" title="Collaborators">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          <span id="members-count-pill" class="pill-count">1</span>
+        </button>
+        <button id="btn-invite" class="btn btn-sm btn-ghost" type="button">
+          Invite
+        </button>
+        <button id="btn-chat" class="btn btn-sm btn-ghost" type="button" title="Project Activity &amp; Chat">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          <span id="chat-unread-pill" class="pill-count unread hidden">0</span>
+        </button>
+        <button id="btn-ws-theme" class="btn btn-sm btn-ghost" type="button" title="Toggle Dark / Light Theme">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button id="btn-ws-notifs" class="btn btn-sm btn-ghost" type="button" title="Notifications">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+          <span id="ws-notif-badge" class="pill-count unread hidden">0</span>
+        </button>
+
+        <div class="menu-wrap">
+          <button id="btn-project-menu" class="btn btn-sm btn-ghost" type="button">Project &#9662;</button>
+          <div id="project-menu-dropdown" class="dropdown-menu hidden">
+            <button id="menu-open-space" type="button">Explore Projects</button>
+            <button id="menu-run-turbowarp" type="button">Run in TurboWarp</button>
+            <button id="menu-download-sb3" type="button">Save to your computer (.sb3)</button>
+            <button id="menu-import-sb3" type="button">Load from your computer (.sb3)</button>
+            <button id="menu-settings" type="button" class="owner-only hidden">Project Settings</button>
+            <div class="dropdown-sep"></div>
+            <button id="menu-leave" type="button" class="danger-item">Back to Front Page</button>
+          </div>
+          <input id="hidden-import-sb3" type="file" accept=".sb3,.zip" class="hidden" />
+        </div>
+      </div>
+    </header>
+
+    <!-- Group Test Banner -->
+    <div id="group-test-banner" class="test-banner group-banner hidden">
+      <div class="test-banner-left">
+        <span class="pulse-dot"></span>
+        <strong>GROUP TEST ACTIVE</strong>
+        <span id="group-test-info" class="banner-sub">Started by Owner</span>
+        <span id="group-test-timer" class="timer-chip">00:00</span>
+        <span id="group-test-participants" class="banner-sub"></span>
+      </div>
+      <div class="test-banner-actions">
+        <button id="btn-group-restart-self" class="btn btn-xs btn-secondary" type="button">Restart My Run</button>
+        <button id="btn-group-feedback" class="btn btn-xs btn-ghost" type="button">Send Feedback</button>
+        <button id="btn-group-restart-all" class="btn btn-xs btn-warning owner-only hidden" type="button">Restart Everyone</button>
+        <button id="btn-group-end" class="btn btn-xs btn-danger owner-only hidden" type="button">End Group Test</button>
+      </div>
+    </div>
+
+    <!-- Solo Test Banner -->
+    <div id="solo-test-banner" class="test-banner solo-banner hidden">
+      <div class="test-banner-left">
+        <span class="solo-dot"></span>
+        <strong>SOLO TEST MODE</strong>
+        <span class="banner-sub">Only you see this test run — teammates keep coding undisturbed.</span>
+      </div>
+      <div class="test-banner-actions">
+        <button id="btn-solo-restart" class="btn btn-xs btn-secondary" type="button">Restart</button>
+        <button id="btn-solo-stop" class="btn btn-xs btn-primary" type="button">Back to Editor</button>
+      </div>
+    </div>
+
+    <!-- Main Editor + Drawer Container -->
+    <div class="editor-stage">
+      <div id="xcratch-loading-overlay" class="xcratch-loading">
+        <div class="spinner"></div>
+        <p id="xcratch-loading-text">Loading Xcratch Editor &amp; Syncing Project...</p>
+      </div>
+
+      <iframe
+        id="xcratch-frame"
+        class="xcratch-frame"
+        title="Xcratch Collaborative Editor"
+        allow="bluetooth; fullscreen"
+      ></iframe>
+
+      <!-- Slide-over Right Drawer -->
+      <aside id="collab-drawer" class="collab-drawer hidden">
+        <div class="drawer-header">
+          <div class="drawer-tabs">
+            <button id="drawer-tab-chat" class="drawer-tab hidden" type="button">Chat</button>
+            <button id="drawer-tab-activity" class="drawer-tab active" type="button">Activity</button>
+            <button id="drawer-tab-members" class="drawer-tab" type="button">Members</button>
+          </div>
+          <button id="drawer-close-btn" class="icon-btn" type="button" aria-label="Close drawer">&times;</button>
+        </div>
+
+        <!-- Chat Panel (Owner-optional, OFF by default) -->
+        <div id="drawer-panel-chat" class="drawer-body hidden">
+          <div id="chat-messages" class="chat-messages"></div>
+          <div id="chat-safety-box" class="ms-safety-box hidden" role="alert"></div>
+          <div id="chat-safe-chips" class="ms-safe-chips"></div>
+          <form id="chat-form" class="chat-form">
+            <input id="chat-input" type="text" maxlength="500" placeholder="Kind messages only (Scratch Safety active)..." autocomplete="off" />
+            <button type="submit" class="btn btn-sm btn-primary">Send</button>
+          </form>
+        </div>
+
+        <!-- Activity Panel -->
+        <div id="drawer-panel-activity" class="drawer-body">
+          <div id="activity-list" class="activity-list"></div>
+        </div>
+
+        <!-- Members & Roles Panel -->
+        <div id="drawer-panel-members" class="drawer-body hidden">
+          <div class="members-summary">
+            <span id="members-role-hint" class="muted-text"></span>
+          </div>
+          <div id="members-list" class="members-list"></div>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <!-- MAKER 3D MULTIPLAYER ENGINE STUDIO -->
+  <div id="maker-view" class="maker-view hidden">
+    <header class="maker-topbar">
+      <div class="maker-topbar-left">
+        <div class="maker-brand">
+          <span class="maker-brand-cube" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#22d3ee" stroke-width="2.2" stroke-linejoin="round"><polygon points="12 2 21 7 21 17 12 22 3 17 3 7 12 2"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+          </span>
+          <span class="maker-brand-title">Maker <span>3D Studio</span></span>
+        </div>
+        <div class="maker-divider"></div>
+        <label class="maker-ctrl-group">
+          <span>World</span>
+          <select id="maker-preset-select" class="maker-select" aria-label="3D Starter World">
+            <option value="blank-3d" selected>Blank 3D Studio</option>
+            <option value="obby-3d">3D Parkour Obby</option>
+            <option value="arena-3d">Multiplayer 3D Arena</option>
+            <option value="racer-3d">3D Neon Runner</option>
+            <option value="island-3d">3D Island Explorer</option>
+          </select>
+        </label>
+        <button id="btn-maker-load-preset" class="btn btn-xs btn-maker-cyan" type="button">Reset World</button>
+        <label class="maker-ctrl-group">
+          <span>Camera</span>
+          <select id="maker-camera-select" class="maker-select" aria-label="3D Camera Mode">
+            <option value="orbit" selected>Free Orbit</option>
+            <option value="third-person">Third-Person</option>
+            <option value="first-person">First-Person</option>
+            <option value="top-down">Top-Down</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="maker-topbar-actions">
+        <div class="maker-room-group">
+          <input id="maker-room-input" type="text" maxlength="28" value="arena-1" placeholder="Room ID" aria-label="3D Multiplayer Room" />
+          <button id="btn-maker-join-room" class="btn btn-xs btn-maker-amber" type="button">Join Room</button>
+          <span id="maker-players-pill" class="maker-players-pill">1 online</span>
+        </div>
+        <button id="btn-maker-play" class="btn btn-xs btn-maker-emerald" type="button">&#9654; Play</button>
+        <button id="btn-maker-stop" class="btn btn-xs btn-maker-dark" type="button">&#9632; Edit</button>
+        <button id="btn-maker-toggle-3d" class="btn btn-xs btn-maker-dark" type="button">Grid: ON</button>
+        <button id="btn-maker-save-json" class="btn btn-xs btn-maker-dark" type="button">Save</button>
+        <button id="btn-maker-load-json" class="btn btn-xs btn-maker-dark" type="button">Load</button>
+        <input id="maker-load-file" type="file" accept=".json" class="hidden" />
+        <button id="btn-maker-exit" class="btn btn-xs btn-maker-dark" type="button">&larr; Exit Maker</button>
+      </div>
+    </header>
+
+    <div class="maker-stage-wrap">
+      <div id="maker-studio-root" class="maker-studio-root"></div>
+    </div>
+  </div>
+
+  <!-- MODALS -->
+  <div id="modal-backdrop" class="modal-backdrop hidden">
+    <!-- Owner Credentials Created Modal -->
+    <div id="modal-created" class="modal hidden">
+      <div class="modal-head">
+        <h3>Project Created!</h3>
+        <button class="icon-btn modal-close" type="button">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p class="muted-text">
+          Your project is now hosted live on MultiScratch. Share the Project Name &amp; Password with friends — or your Team automatically got invited!
+        </p>
+        <div class="cred-box">
+          <div><span class="cred-label">Project Name:</span> <code id="created-proj-name"></code></div>
+          <div><span class="cred-label">Owner PIN (save this!):</span> <code id="created-owner-pin"></code></div>
+        </div>
+        <p class="muted-text small-note">
+          Keep your Owner PIN safe — only the Owner can publish this project to Project Space or reclaim Owner control.
+        </p>
+      </div>
+      <div class="modal-foot">
+        <button id="btn-copy-created-creds" class="btn btn-secondary" type="button">Copy Login Info</button>
+        <button class="btn btn-primary modal-close" type="button">Start Building</button>
+      </div>
+    </div>
+
+    <!-- Invite Modal -->
+    <div id="modal-invite" class="modal hidden">
+      <div class="modal-head">
+        <h3>Invite Collaborators</h3>
+        <button class="icon-btn modal-close" type="button">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="cred-box">
+          <div class="cred-row">
+            <span>Shareable Login: Friends can join at <code id="invite-origin-url"></code> using Project Name <code id="invite-proj-name"></code> + the project password.</span>
+          </div>
+        </div>
+
+        <div id="owner-invite-controls" class="hidden">
+          <h4 class="section-sub">Create One-Click Invite Link (No Password Needed)</h4>
+          <form id="create-invite-form" class="invite-form-grid">
+            <label class="field">
+              <span>Assigned Role</span>
+              <select id="invite-role-select">
+                <option value="editor">Editor</option>
+                <option value="tester">Tester</option>
+                <option value="viewer">Viewer</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Max Uses</span>
+              <input id="invite-max-uses" type="number" min="1" placeholder="Unlimited" />
+            </label>
+            <button type="submit" class="btn btn-primary" style="align-self: end;">Create Link</button>
+          </form>
+
+          <h4 class="section-sub" style="margin-top: 14px;">Active Invite Links</h4>
+          <div id="invites-list" class="invites-list"></div>
+        </div>
+
+        <p id="non-owner-invite-note" class="muted-text hidden">
+          Only the project owner can generate role-assigned invite links. Anyone with the Project Name and Password can still join from the home page!
+        </p>
+      </div>
+      <div class="modal-foot">
+        <button class="btn btn-secondary modal-close" type="button">Done</button>
+      </div>
+    </div>
+
+    <!-- Project Settings Modal (Owner Only) -->
+    <div id="modal-settings" class="modal hidden">
+      <div class="modal-head">
+        <h3>Project Settings</h3>
+        <button class="icon-btn modal-close" type="button">&times;</button>
+      </div>
+      <div class="modal-body">
+        <form id="settings-form" class="stack-form">
+          <label class="field">
+            <span>Default Role for Password Logins</span>
+            <select id="settings-default-role">
+              <option value="editor">Editor</option>
+              <option value="tester">Tester</option>
+              <option value="viewer">Viewer</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>New Project Password (6+ chars, leave blank to keep current)</span>
+            <input id="settings-new-password" type="password" minlength="6" maxlength="128" autocomplete="new-password" placeholder="Enter new password" />
+          </label>
+          <label class="checkbox-field">
+            <input id="settings-non-scratch" type="checkbox" />
+            <span>Enable non-Scratch features (Xcratch, PenguinMod &amp; TurboWarp extensions)</span>
+          </label>
+          <label class="checkbox-field">
+            <input id="settings-allow-chat" type="checkbox" />
+            <span>Enable live text chat (Owner-only &mdash; Scratch Safety Filter enforced)</span>
+          </label>
+          <div id="settings-error" class="form-error hidden"></div>
+          <button type="submit" class="btn btn-primary">Save Settings</button>
+        </form>
+        <hr class="sep" />
+        <div class="danger-zone">
+          <div>
+            <strong>Delete Project</strong>
+            <p class="muted-text small-note">Permanently removes this project and disconnects all collaborators.</p>
+          </div>
+          <button id="btn-delete-project" class="btn btn-danger btn-sm" type="button">Delete</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Share Project Modal (Owner Only) -->
+    <div id="modal-publish" class="modal modal-lg hidden">
+      <div class="modal-head">
+        <h3>Share Project</h3>
+        <button class="icon-btn modal-close" type="button">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p class="muted-text" style="margin-top:0;">
+          As the <strong>Project Owner</strong>, you decide whether this project is shared on Explore where anyone can play, comment, like, and remix it.
+        </p>
+        <form id="publish-form" class="stack-form">
+          <div class="publish-thumb-row">
+            <div class="publish-thumb-preview">
+              <img id="publish-thumb-img" src="" alt="Cover Preview" />
+            </div>
+            <div class="publish-thumb-controls">
+              <button id="btn-capture-stage-thumb" class="btn btn-secondary btn-sm" type="button">Capture Stage Snapshot</button>
+              <label class="btn btn-ghost btn-sm upload-btn-label">
+                Upload Cover Image
+                <input id="publish-thumb-file" type="file" accept="image/*" class="hidden" />
+              </label>
+              <span class="small-muted">Tip: Click Capture while your stage looks great!</span>
+            </div>
+          </div>
+
+          <div class="two-col">
+            <label class="field">
+              <span>Public Title</span>
+              <input id="publish-title" type="text" maxlength="80" required />
+            </label>
+            <label class="field">
+              <span>Category</span>
+              <select id="publish-category">
+                <option value="Games">Games</option>
+                <option value="Animations">Animations</option>
+                <option value="Art">Art</option>
+                <option value="Music">Music</option>
+                <option value="Stories">Stories</option>
+                <option value="Experiments">Experiments</option>
+              </select>
+            </label>
+          </div>
+
+          <label class="field">
+            <span>Description</span>
+            <textarea id="publish-description" rows="3" maxlength="1200" placeholder="Tell players what your project is about..."></textarea>
+          </label>
+          <label class="field">
+            <span>Instructions / Controls</span>
+            <textarea id="publish-instructions" rows="2" maxlength="1200" placeholder="Arrow keys to move, Space to jump..."></textarea>
+          </label>
+          <label class="field">
+            <span>Tags (comma-separated)</span>
+            <input id="publish-tags" type="text" maxlength="120" placeholder="platformer, multiplayer, arcade" />
+          </label>
+
+          <div id="publish-safety-box" class="ms-safety-box hidden" role="alert"></div>
+          <div id="publish-error" class="form-error hidden"></div>
+          <div class="publish-footer-actions">
+            <button id="btn-unpublish-project" class="btn btn-danger hidden" type="button">Unshare Project</button>
+            <div style="flex:1;"></div>
+            <button type="submit" class="btn btn-share btn-lg">Share Project</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Project Templates Modal (Built-in MultiScratch Templates + Scratch.mit.edu Templates) -->
+    <div id="modal-scratch-browser" class="modal modal-xl hidden">
+      <div class="modal-head">
+        <h3>Project Templates</h3>
+        <button class="icon-btn modal-close" type="button">&times;</button>
+      </div>
+      <div class="modal-body">
+        <!-- Test & Use Active Player View (shown when user clicks Test Template) -->
+        <div id="scratch-player-stage" class="scratch-player-stage hidden">
+          <div class="preview-player-bar">
+            <div class="preview-meta">
+              <strong id="scratch-player-title">Testing Template</strong>
+              <span id="scratch-player-author" class="small-muted"></span>
+            </div>
+            <div class="preview-bar-actions">
+              <button id="btn-scratch-player-restart" class="btn btn-sm btn-secondary" type="button">Restart</button>
+              <button id="btn-scratch-see-inside" class="btn btn-sm btn-primary" type="button">See Inside</button>
+              <button id="btn-scratch-player-remix" class="btn btn-sm btn-accent" type="button">Use This Template</button>
+              <button id="btn-scratch-player-back" class="btn btn-sm btn-ghost" type="button">&larr; Back to Templates</button>
+            </div>
+          </div>
+          <div id="scratch-player-error" class="form-error hidden" style="margin-bottom:10px;"></div>
+          <div id="scratch-see-inside-banner" class="see-inside-banner hidden">
+            <span><strong>Read-Only See Inside:</strong> Inspecting blocks, costumes &amp; sounds without changing the original template.</span>
+            <button id="btn-scratch-back-player" class="btn btn-xs btn-secondary" type="button">Back to Player</button>
+          </div>
+          <div class="preview-frame-shell">
+            <div id="scratch-player-loading" class="xcratch-loading hidden">
+              <div class="spinner"></div>
+              <p>Loading template into live player...</p>
+            </div>
+            <iframe id="scratch-player-frame" class="preview-iframe" title="Scratch Template Test Player" allow="fullscreen; microphone"></iframe>
+          </div>
+          <div id="scratch-player-reactions-row" class="scratch-player-reactions-row">
+            <div class="reaction-bar">
+              <button id="btn-scratch-like" class="react-btn" type="button"><svg class="ms-ui-ico" viewBox="0 0 24 24" fill="currentColor"><path d="M2 21h4V9H2v12zm20-11c0-1.1-.9-2-2-2h-6.31l.95-4.57.03-.32c0-.41-.17-.79-.44-1.06L13.17 1 6.59 7.59C6.22 7.95 6 8.45 6 9v10c0 1.1.9 2 2 2h9c.83 0 1.54-.5 1.84-1.22l3.02-7.05c.09-.23.14-.47.14-.73v-2z"/></svg> Like <span id="scratch-like-count">0</span></button>
+              <button id="btn-scratch-dislike" class="react-btn" type="button"><svg class="ms-ui-ico" viewBox="0 0 24 24" fill="currentColor"><path d="M22 3h-4v12h4V3zM2 14c0 1.1.9 2 2 2h6.31l-.95 4.57-.03.32c0 .41.17.79.44 1.06L10.83 23l6.59-6.59c.36-.36.58-.86.58-1.41V5c0-1.1-.9-2-2-2H7c-.83 0-1.54.5-1.84 1.22l-3.02 7.05c-.09.23-.14.47-.14.73v2z"/></svg> Dislike <span id="scratch-dislike-count">0</span></button>
+              <button id="btn-scratch-star" class="react-btn" type="button"><svg class="ms-ui-ico" viewBox="0 0 24 24" fill="currentColor"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg> Star <span id="scratch-star-count">0</span></button>
+            </div>
+            <div class="reaction-bar">
+              <span class="small-muted" style="margin-right:4px;">Creator:</span>
+              <button id="btn-scratch-author-follow" class="react-btn" type="button"><svg class="ms-ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg> Follow <span id="scratch-author-follow-count">0</span></button>
+              <button id="btn-scratch-author-like" class="react-btn" type="button"><svg class="ms-ui-ico" viewBox="0 0 24 24" fill="currentColor"><path d="M2 21h4V9H2v12zm20-11c0-1.1-.9-2-2-2h-6.31l.95-4.57.03-.32c0-.41-.17-.79-.44-1.06L13.17 1 6.59 7.59C6.22 7.95 6 8.45 6 9v10c0 1.1.9 2 2 2h9c.83 0 1.54-.5 1.84-1.22l3.02-7.05c.09-.23.14-.47.14-.73v-2z"/></svg> <span id="scratch-author-like-count">0</span></button>
+              <button id="btn-scratch-author-dislike" class="react-btn" type="button"><svg class="ms-ui-ico" viewBox="0 0 24 24" fill="currentColor"><path d="M22 3h-4v12h4V3zM2 14c0 1.1.9 2 2 2h6.31l-.95 4.57-.03.32c0 .41.17.79.44 1.06L10.83 23l6.59-6.59c.36-.36.58-.86.58-1.41V5c0-1.1-.9-2-2-2H7c-.83 0-1.54.5-1.84 1.22l-3.02 7.05c-.09.23-.14.47-.14.73v2z"/></svg> <span id="scratch-author-dislike-count">0</span></button>
+              <button id="btn-scratch-author-star" class="react-btn" type="button"><svg class="ms-ui-ico" viewBox="0 0 24 24" fill="currentColor"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg> <span id="scratch-author-star-count">0</span></button>
+            </div>
+          </div>
+          <p id="scratch-player-desc" class="muted-text" style="margin: 10px 0 0;"></p>
+        </div>
+
+        <!-- Templates Tabs + Panels -->
+        <div id="templates-tabs-wrap">
+          <div id="templates-tab-bar" class="chip-bar" role="tablist" style="margin-bottom: 14px;">
+            <button id="tab-templates-builtin" class="chip-btn active" type="button" role="tab" aria-selected="true">MultiScratch Pre-Made Templates</button>
+            <button id="tab-templates-scratch" class="chip-btn" type="button" role="tab" aria-selected="false">Scratch.mit.edu Templates</button>
+          </div>
+
+          <!-- Built-in MultiScratch Templates -->
+          <div id="builtin-templates-panel">
+            <div class="filter-toolbar" style="margin-bottom: 12px;">
+              <div id="builtin-templates-cat-bar" class="chip-bar">
+                <button class="chip-btn active" type="button" data-tcat="All">All Templates</button>
+                <button class="chip-btn" type="button" data-tcat="Games">Games</button>
+                <button class="chip-btn" type="button" data-tcat="Stories">Stories</button>
+                <button class="chip-btn" type="button" data-tcat="Art">Art</button>
+              </div>
+            </div>
+            <div id="builtin-templates-grid" class="cards-grid cards-grid-compact"></div>
+          </div>
+
+          <!-- Scratch.mit.edu Templates Search & Explore List -->
+          <div id="scratch-browser-list-panel" class="hidden">
+            <div class="filter-toolbar" style="margin-bottom: 12px;">
+              <div class="search-box-wrap">
+                <span class="search-icon" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+                </span>
+                <input id="scratch-search-input" type="search" placeholder="Search Scratch.mit.edu templates, or paste a Scratch ID / URL..." />
+              </div>
+              <div id="scratch-mode-bar" class="chip-bar">
+                <button class="chip-btn active" type="button" data-mode="popular">Popular</button>
+                <button class="chip-btn" type="button" data-mode="trending">Trending</button>
+                <button class="chip-btn" type="button" data-mode="recent">Recent</button>
+              </div>
+              <select id="scratch-category-select" class="compact-select">
+                <option value="*">All Categories</option>
+                <option value="games">Games</option>
+                <option value="animations">Animations</option>
+                <option value="art">Art</option>
+                <option value="music">Music</option>
+                <option value="stories">Stories</option>
+                <option value="tutorials">Tutorials</option>
+              </select>
+              <button id="btn-scratch-search-go" class="btn btn-primary btn-sm" type="button">Search</button>
+            </div>
+
+            <div id="scratch-results-grid" class="cards-grid cards-grid-compact"></div>
+            <div class="load-more-row">
+              <button id="btn-scratch-load-more" class="btn btn-secondary hidden" type="button">Load More Scratch Templates</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Project Space Player Modal (MultiScratch + Scratch + See Inside) -->
+    <div id="modal-space-player" class="modal modal-xl hidden">
+      <div class="modal-head">
+        <div class="space-modal-title-wrap">
+          <h3 id="space-player-title">Project Title</h3>
+          <span id="space-player-source-badge" class="badge-pill source-badge-ms">MultiScratch</span>
+          <span id="space-player-category" class="badge-pill">Games</span>
+        </div>
+        <button class="icon-btn modal-close" type="button">&times;</button>
+      </div>
+      <div class="modal-body space-player-layout">
+        <div class="space-player-left">
+          <div id="space-see-inside-banner" class="see-inside-banner hidden">
+            <span><strong>Read-Only See Inside:</strong> Browse all code, costumes &amp; sounds — original project code will not be changed.</span>
+            <div style="display:flex;gap:6px;">
+              <button id="btn-space-back-player" class="btn btn-xs btn-secondary" type="button">Back to Player</button>
+            </div>
+          </div>
+          <div class="preview-frame-shell preview-frame-tall">
+            <div id="space-player-loading" class="xcratch-loading hidden">
+              <div class="spinner"></div>
+              <p>Loading Project Space player...</p>
+            </div>
+            <iframe id="space-player-frame" class="preview-iframe" title="Project Space Player" allow="fullscreen; microphone"></iframe>
+          </div>
+          <div class="space-player-actions">
+            <button id="btn-space-restart" class="btn btn-sm btn-secondary" type="button">Green Flag / Restart</button>
+            <button id="btn-space-see-inside" class="btn btn-sm btn-primary" type="button">See Inside</button>
+            <button id="btn-space-remix" class="btn btn-sm btn-accent" type="button">Remix</button>
+            <button id="btn-space-download" class="btn btn-sm btn-ghost" type="button">Download .sb3</button>
+            <button id="btn-space-copy-link" class="btn btn-sm btn-ghost" type="button">Copy Link</button>
+          </div>
+          <div class="reaction-bar" style="margin-top:8px;">
+            <button id="btn-space-like" class="react-btn" type="button"><svg class="ms-ui-ico" viewBox="0 0 24 24" fill="currentColor"><path d="M2 21h4V9H2v12zm20-11c0-1.1-.9-2-2-2h-6.31l.95-4.57.03-.32c0-.41-.17-.79-.44-1.06L13.17 1 6.59 7.59C6.22 7.95 6 8.45 6 9v10c0 1.1.9 2 2 2h9c.83 0 1.54-.5 1.84-1.22l3.02-7.05c.09-.23.14-.47.14-.73v-2z"/></svg> Like <span id="space-like-count">0</span></button>
+            <button id="btn-space-dislike" class="react-btn" type="button"><svg class="ms-ui-ico" viewBox="0 0 24 24" fill="currentColor"><path d="M22 3h-4v12h4V3zM2 14c0 1.1.9 2 2 2h6.31l-.95 4.57-.03.32c0 .41.17.79.44 1.06L10.83 23l6.59-6.59c.36-.36.58-.86.58-1.41V5c0-1.1-.9-2-2-2H7c-.83 0-1.54.5-1.84 1.22l-3.02 7.05c-.09.23-.14.47-.14.73v2z"/></svg> Dislike <span id="space-dislike-count">0</span></button>
+            <button id="btn-space-star" class="react-btn" type="button"><svg class="ms-ui-ico" viewBox="0 0 24 24" fill="currentColor"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg> Star <span id="space-star-count">0</span></button>
+          </div>
+          <div class="space-author-card">
+            <span id="space-player-author-avatar"></span>
+            <div style="flex:1;min-width:0;">
+              <div class="author-line">Created by <strong id="space-player-author">Owner</strong> <span id="space-player-team-chip" class="team-mini-chip hidden"></span></div>
+              <div id="space-player-stats" class="small-muted">0 plays &middot; 0 remixes</div>
+              <div class="reaction-bar" style="margin-top:6px;">
+                <button id="btn-author-follow" class="react-btn" type="button"><svg class="ms-ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg> Follow <span id="author-follow-count">0</span></button>
+                <button id="btn-author-like" class="react-btn" type="button"><svg class="ms-ui-ico" viewBox="0 0 24 24" fill="currentColor"><path d="M2 21h4V9H2v12zm20-11c0-1.1-.9-2-2-2h-6.31l.95-4.57.03-.32c0-.41-.17-.79-.44-1.06L13.17 1 6.59 7.59C6.22 7.95 6 8.45 6 9v10c0 1.1.9 2 2 2h9c.83 0 1.54-.5 1.84-1.22l3.02-7.05c.09-.23.14-.47.14-.73v-2z"/></svg> <span id="author-like-count">0</span></button>
+                <button id="btn-author-dislike" class="react-btn" type="button"><svg class="ms-ui-ico" viewBox="0 0 24 24" fill="currentColor"><path d="M22 3h-4v12h4V3zM2 14c0 1.1.9 2 2 2h6.31l-.95 4.57-.03.32c0 .41.17.79.44 1.06L10.83 23l6.59-6.59c.36-.36.58-.86.58-1.41V5c0-1.1-.9-2-2-2H7c-.83 0-1.54.5-1.84 1.22l-3.02 7.05c-.09.23-.14.47-.14.73v2z"/></svg> <span id="author-dislike-count">0</span></button>
+                <button id="btn-author-star" class="react-btn" type="button"><svg class="ms-ui-ico" viewBox="0 0 24 24" fill="currentColor"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg> <span id="author-star-count">0</span></button>
+              </div>
+            </div>
+          </div>
+          <div class="space-text-block" id="space-player-instructions-box">
+            <strong>Instructions</strong>
+            <p id="space-player-instructions" class="muted-text"></p>
+          </div>
+          <div class="space-text-block">
+            <strong>Notes &amp; Description</strong>
+            <p id="space-player-description" class="muted-text"></p>
+          </div>
+        </div>
+
+        <div id="space-player-comments-col" class="space-player-right">
+          <h4>Comments <span class="ms-safety-badge">Scratch Safety Filter</span></h4>
+          <div id="space-comments-list" class="space-comments-list"></div>
+          <div id="space-comment-safety-box" class="ms-safety-box hidden" role="alert"></div>
+          <div id="space-comment-safe-chips" class="ms-safe-chips"></div>
+          <form id="space-comment-form" class="chat-form" style="padding:10px 0 0;border:none;background:transparent;">
+            <input id="space-comment-input" type="text" maxlength="400" placeholder="Share kind Scratch feedback..." required />
+            <button type="submit" class="btn btn-sm btn-primary">Post</button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <!-- Remix Launch Setup Modal -->
+    <div id="modal-remix-launch" class="modal hidden">
+      <div class="modal-head">
+        <h3>Remix Project</h3>
+        <button class="icon-btn modal-close" type="button">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p id="remix-source-label" class="muted-text"></p>
+        <form id="remix-launch-form" class="stack-form">
+          <label class="field">
+            <span>New Project Name</span>
+            <input id="remix-project-name" type="text" maxlength="64" required />
+          </label>
+          <label class="field">
+            <span>Project Password (min 6 characters)</span>
+            <input id="remix-project-password" type="password" minlength="6" maxlength="128" placeholder="At least 6 characters" required />
+          </label>
+          <label class="field">
+            <span>Your Name (Owner)</span>
+            <input id="remix-owner-name" type="text" maxlength="32" required />
+          </label>
+          <label class="checkbox-field hidden" id="remix-auto-invite-wrap">
+            <input id="remix-auto-invite-team" type="checkbox" checked />
+            <span id="remix-auto-invite-label">Automatically invite my Team</span>
+          </label>
+          <div id="remix-safety-box" class="ms-safety-box hidden" role="alert"></div>
+          <div id="remix-error" class="form-error hidden"></div>
+          <button id="remix-submit-btn" type="submit" class="btn btn-accent btn-lg">Create Remix &amp; Open Editor</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Host Game Jam Modal -->
+    <div id="modal-host-jam" class="modal hidden">
+      <div class="modal-head">
+        <h3>Host a Game Jam</h3>
+        <button class="icon-btn modal-close" type="button">&times;</button>
+      </div>
+      <div class="modal-body">
+        <form id="host-jam-form" class="stack-form">
+          <div class="two-col">
+            <label class="field">
+              <span>Jam Title</span>
+              <input id="jam-create-title" type="text" maxlength="80" placeholder="e.g. Pixel Boss Jam" required />
+            </label>
+            <label class="field">
+              <span>Host Name</span>
+              <input id="jam-create-host" type="text" maxlength="32" placeholder="Your display name" required />
+            </label>
+          </div>
+          <label class="field">
+            <span>Theme</span>
+            <input id="jam-create-theme" type="text" maxlength="120" placeholder="e.g. Gravity Flip / One Button" required />
+          </label>
+          <div class="two-col">
+            <label class="field">
+              <span>Jam Emblem</span>
+              <select id="jam-create-icon">
+                <option value="jam:trophy">Trophy</option>
+                <option value="jam:gamepad">Arcade Gamepad</option>
+                <option value="jam:rocket">Rocket</option>
+                <option value="jam:bolt">Lightning Bolt</option>
+                <option value="jam:star">Golden Star</option>
+                <option value="jam:palette">Art Palette</option>
+                <option value="jam:dragon">Dragon Boss</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Banner Accent Color</span>
+              <input id="jam-create-color" type="color" value="#6366f1" />
+            </label>
+          </div>
+          <label class="field">
+            <span>Duration</span>
+            <select id="jam-create-duration">
+              <option value="24">24 Hours (Sprint)</option>
+              <option value="72">3 Days (Weekend Jam)</option>
+              <option value="168" selected>7 Days (Week Jam)</option>
+              <option value="336">14 Days</option>
+              <option value="720">30 Days</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>Description</span>
+            <textarea id="jam-create-desc" rows="2" maxlength="1200" placeholder="Describe the vibe and prizes..."></textarea>
+          </label>
+          <label class="field">
+            <span>Rules</span>
+            <textarea id="jam-create-rules" rows="2" maxlength="1200" placeholder="Original art/code welcome, remixing allowed..."></textarea>
+          </label>
+          <div id="jam-safety-box" class="ms-safety-box hidden" role="alert"></div>
+          <div id="host-jam-error" class="form-error hidden"></div>
+          <button type="submit" class="btn btn-accent btn-lg">Launch Game Jam</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Game Jam Detail & Leaderboard Modal -->
+    <div id="modal-jam-detail" class="modal modal-xl hidden">
+      <div class="modal-head">
+        <div class="jam-modal-head-info">
+          <span id="jam-detail-icon" class="jam-big-icon">&#127942;</span>
+          <div>
+            <h3 id="jam-detail-title">Jam Title</h3>
+            <div id="jam-detail-meta" class="small-muted"></div>
+          </div>
+        </div>
+        <button class="icon-btn modal-close" type="button">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="jam-detail-top">
+          <div class="jam-info-card">
+            <div class="jam-theme-pill">Theme: <strong id="jam-detail-theme"></strong></div>
+            <p id="jam-detail-desc" class="muted-text"></p>
+            <div id="jam-detail-rules-box" class="small-muted"></div>
+          </div>
+          <div class="jam-submit-card">
+            <strong>Submit Your Project</strong>
+            <p class="small-muted">Requires being logged into a <strong>published</strong> MultiScratch project as its <strong>Owner</strong>.</p>
+            <div id="jam-submit-active-proj" class="hidden">
+              <div class="small-muted" style="margin-bottom:6px;">Active owned project: <strong id="jam-submit-proj-name"></strong></div>
+              <input id="jam-submit-note" type="text" maxlength="240" placeholder="Optional submission note..." style="margin-bottom:8px;width:100%;" />
+              <div id="jam-submit-safety-box" class="ms-safety-box hidden" role="alert"></div>
+              <button id="btn-jam-submit-entry" class="btn btn-accent btn-sm" type="button">+ Submit to Jam</button>
+            </div>
+            <div id="jam-submit-hint" class="small-muted">
+              Open a project you own, click <strong>Publish</strong> to put it in Project Space, then submit it here!
+            </div>
+          </div>
+        </div>
+
+        <h4 class="section-sub" style="margin-top:16px;">Entries &amp; Voting Leaderboard</h4>
+        <div id="jam-entries-list" class="jam-entries-list"></div>
+      </div>
+    </div>
+
+    <!-- Create Team Modal -->
+    <div id="modal-create-team" class="modal hidden">
+      <div class="modal-head">
+        <h3>Create a Team</h3>
+        <button class="icon-btn modal-close" type="button">&times;</button>
+      </div>
+      <div class="modal-body">
+        <form id="create-team-form" class="stack-form">
+          <label class="field">
+            <span>Team Icon <span class="small-muted">(Controlled by Team Owner)</span></span>
+            <div id="create-team-icon-picker" class="icon-picker-grid"></div>
+            <label class="btn btn-xs btn-ghost upload-btn-label" style="margin-top:6px;">
+              Upload Custom Team Icon
+              <input id="create-team-icon-file" type="file" accept="image/*" class="hidden" />
+            </label>
+          </label>
+          <label class="field">
+            <span>Team Name</span>
+            <input id="team-create-name" type="text" minlength="2" maxlength="48" placeholder="e.g. Nebula Studios" required />
+          </label>
+          <label class="field">
+            <span>Team Description</span>
+            <textarea id="team-create-desc" rows="2" maxlength="300" placeholder="What does your team love building?"></textarea>
+          </label>
+          <div class="two-col">
+            <label class="field">
+              <span>Your Display Name (Team Owner)</span>
+              <input id="team-create-owner" type="text" maxlength="32" required />
+            </label>
+            <label class="field">
+              <span>Team Join Password (min 6 chars)</span>
+              <input id="team-create-password" type="password" minlength="6" maxlength="128" required />
+            </label>
+          </div>
+          <div id="team-create-safety-box" class="ms-safety-box hidden" role="alert"></div>
+          <div id="create-team-error" class="form-error hidden"></div>
+          <button type="submit" class="btn btn-primary btn-lg">Create Team</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Join Team Modal -->
+    <div id="modal-join-team" class="modal hidden">
+      <div class="modal-head">
+        <h3>Join a Team</h3>
+        <button class="icon-btn modal-close" type="button">&times;</button>
+      </div>
+      <div class="modal-body">
+        <form id="join-team-form" class="stack-form">
+          <label class="field">
+            <span>Team Name (or leave blank if using Invite Code)</span>
+            <input id="team-join-name" type="text" maxlength="48" placeholder="Exact team name" />
+          </label>
+          <div class="two-col">
+            <label class="field">
+              <span>Team Password</span>
+              <input id="team-join-password" type="password" maxlength="128" placeholder="Team password" />
+            </label>
+            <label class="field">
+              <span>Or Team Invite Code</span>
+              <input id="team-join-invite" type="text" maxlength="16" placeholder="e.g. TMABC123" />
+            </label>
+          </div>
+          <label class="field">
+            <span>Your Display Name</span>
+            <input id="team-join-display" type="text" maxlength="32" required />
+          </label>
+          <div id="team-join-safety-box" class="ms-safety-box hidden" role="alert"></div>
+          <div id="join-team-error" class="form-error hidden"></div>
+          <button type="submit" class="btn btn-primary btn-lg">Join Team</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Edit Team Modal (Team Owner Only) -->
+    <div id="modal-edit-team" class="modal hidden">
+      <div class="modal-head">
+        <h3>Edit Team Icon, Name &amp; Description</h3>
+        <button class="icon-btn modal-close" type="button">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p class="small-muted" style="margin-top:0;">Only the <strong>Team Owner</strong> can change the Team Icon, Name, and Description. Members keep their own personal Profile Pictures.</p>
+        <form id="edit-team-form" class="stack-form">
+          <label class="field">
+            <span>Team Icon</span>
+            <div id="edit-team-icon-picker" class="icon-picker-grid"></div>
+            <label class="btn btn-xs btn-ghost upload-btn-label" style="margin-top:6px;">
+              Upload Custom Team Icon
+              <input id="edit-team-icon-file" type="file" accept="image/*" class="hidden" />
+            </label>
+          </label>
+          <label class="field">
+            <span>Team Name</span>
+            <input id="edit-team-name" type="text" minlength="2" maxlength="48" required />
+          </label>
+          <label class="field">
+            <span>Team Description</span>
+            <textarea id="edit-team-desc" rows="3" maxlength="300"></textarea>
+          </label>
+          <div id="edit-team-safety-box" class="ms-safety-box hidden" role="alert"></div>
+          <div id="edit-team-error" class="form-error hidden"></div>
+          <button type="submit" class="btn btn-primary btn-lg">Save Team Changes</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Run in TurboWarp Modal -->
+    <div id="modal-turbowarp" class="modal modal-xl hidden">
+      <div class="modal-head">
+        <h3 style="display:flex;align-items:center;gap:8px;">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="#ff4c4c" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+          <span>Run in TurboWarp</span>
+        </h3>
+        <button class="icon-btn modal-close" type="button">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="tw-section-card">
+          <div class="tw-section-head">
+            <div>
+              <strong>Built-in Editor TurboWarp Boost</strong>
+              <div class="small-muted">Instantly applies 60 FPS &amp; TurboWarp runtime options inside your live workspace (works offline &amp; on localhost).</div>
+            </div>
+            <span id="tw-inline-status" class="tw-status-pill">Standard (30 FPS)</span>
+          </div>
+          <div class="tw-options-row">
+            <label class="checkbox-field"><input id="tw-opt-60fps" type="checkbox" checked /><span>60 FPS Gameplay</span></label>
+            <label class="checkbox-field"><input id="tw-opt-turbo" type="checkbox" /><span>Turbo Mode (Max Speed)</span></label>
+            <label class="checkbox-field"><input id="tw-opt-limits" type="checkbox" checked /><span>Remove Clone &amp; Fencing Limits</span></label>
+          </div>
+          <div class="tw-actions-row">
+            <button id="btn-tw-apply-inline" class="btn btn-sm btn-turbowarp" type="button">Apply to Live Editor</button>
+            <button id="btn-tw-reset-inline" class="btn btn-sm btn-ghost" type="button">Reset to Standard</button>
+          </div>
+        </div>
+
+        <div class="tw-section-card">
+          <div class="tw-section-head">
+            <div>
+              <strong>TurboWarp.org Compiled Player</strong>
+              <div class="small-muted">Run the compiled TurboWarp player or export your <code>.sb3</code> directly to TurboWarp.org.</div>
+            </div>
+          </div>
+          <div class="tw-actions-row">
+            <button id="btn-tw-load-embed" class="btn btn-sm btn-turbowarp" type="button">Run in Embedded TurboWarp</button>
+            <button id="btn-tw-open-external" class="btn btn-sm btn-secondary" type="button">Open on TurboWarp.org</button>
+            <button id="btn-tw-download-sb3" class="btn btn-sm btn-ghost" type="button">Download .sb3</button>
+          </div>
+          <div id="tw-localhost-note" class="tw-localhost-note hidden">
+            <strong>Localhost Notice:</strong> External <code>turbowarp.org</code> cannot fetch files from a private <code>localhost</code> URL. Use <strong>Built-in Editor TurboWarp Boost</strong> above for instant 60 FPS, or click <strong>Download .sb3</strong> and load it into <strong>Open on TurboWarp.org</strong>.
+          </div>
+          <div id="tw-embed-wrap" class="preview-frame-shell hidden" style="margin-top:12px;">
+            <iframe id="tw-embed-frame" class="preview-iframe" title="TurboWarp Compiled Player" allow="fullscreen; gamepad; microphone"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Personal Profile Picture & Display Name Modal -->
+    <div id="modal-profile" class="modal hidden">
+      <div class="modal-head">
+        <h3>Your Profile</h3>
+        <button class="icon-btn modal-close" type="button">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p class="muted-text" style="margin-top:0;">
+          Choose how <strong>you look</strong> across teams, collaborators, presence, and comments. (This is your personal picture &mdash; not the Team Icon!)
+        </p>
+        <form id="profile-form" class="stack-form">
+          <div class="profile-preview-row">
+            <div id="profile-current-preview"></div>
+            <div class="profile-upload-col">
+              <label class="btn btn-sm btn-secondary upload-btn-label">
+                Upload Custom Picture
+                <input id="profile-avatar-file" type="file" accept="image/*" class="hidden" />
+              </label>
+              <span class="small-muted">Or pick a character avatar below:</span>
+            </div>
+          </div>
+          <div id="profile-avatar-picker" class="icon-picker-grid"></div>
+          <label class="field">
+            <span>Default Display Name</span>
+            <input id="profile-display-name" type="text" maxlength="32" placeholder="Your name" required />
+          </label>
+          <div id="profile-safety-box" class="ms-safety-box hidden" role="alert"></div>
+          <div class="settings-divider" style="margin:2px 0 4px;">
+            <div style="font-weight:700;font-size:13px;margin-bottom:8px;">Default Project Settings (Auto-Synced)</div>
+            <label class="field">
+              <span>Default Role for Password Joiners</span>
+              <select id="profile-default-role">
+                <option value="editor">Editor (Can edit with you)</option>
+                <option value="tester">Tester (Test player mode only)</option>
+                <option value="viewer">Viewer (Read-only)</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Editor &amp; Portal Theme</span>
+              <select id="profile-theme">
+                <option value="light">Scratch Classic (Light)</option>
+                <option value="dark">Dark Mode</option>
+              </select>
+            </label>
+            <label class="check-field" style="margin-top:6px;">
+              <input id="profile-default-non-scratch" type="checkbox" />
+              <span>Enable Non-Scratch features by default on new projects</span>
+            </label>
+          </div>
+          <button type="submit" class="btn btn-primary btn-lg">Save My Profile Look</button>
+        </form>
+      </div>
+    </div>
+  </div>

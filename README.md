@@ -100,4 +100,4 @@ npm test
 
 ## License
 
-MultiScratch is licensed under **AGPL-3.0-only** (see [LICENSE](./LICENSE)). When hosting publicly, set `SOURCE_URL` in `.env` so the footer **Source Code (AGPL-3.0)** link points to your source repository or archive.
+MultiScratch is licensed under **AGPL-3.0-only** (see [LICENSE](LICENSE)). When hosting publicly, set `SOURCE_URL` in `.env` so the footer **Source Code (AGPL-3.0)** link points to your source repository or archive.

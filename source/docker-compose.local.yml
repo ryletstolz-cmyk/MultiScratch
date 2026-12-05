@@ -1,0 +1,6 @@
+services:
+  multiscratch:
+    ports:
+      - "127.0.0.1:3000:3000"
+    environment:
+      - TRUST_CF_CONNECTING_IP=false

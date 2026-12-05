@@ -1,0 +1,40 @@
+services:
+  multiscratch:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    user: node
+    restart: unless-stopped
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    volumes:
+      - ./data:/data
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+      - DATA_DIR=/data
+      - XCRATCH_CACHE_DIR=/data/xcratch-cache
+      - TRUST_CF_CONNECTING_IP=true
+      - SOURCE_URL=${SOURCE_URL:-}
+    networks:
+      - tunnel
+
+  cloudflared:
+    image: cloudflare/cloudflared:latest
+    restart: unless-stopped
+    command: tunnel --no-autoupdate run
+    environment:
+      - TUNNEL_TOKEN=${TUNNEL_TOKEN}
+    depends_on:
+      - multiscratch
+    networks:
+      - tunnel
+
+networks:
+  tunnel:
+    driver: bridge
